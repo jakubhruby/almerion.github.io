@@ -1,0 +1,2 @@
+### 63. DV 2400
+Třem princům se v jejich podzemním vězení podařilo dostat se do [[Svět bloudivých duší|SBD]] a uzavřít spojenectví s [prastarými](Prastaří.md), založené na společném tažení proti Devítce. Toto spojenectví stvrdili sloučením jednoho Stínu a těla již zemřelého krále Adira. Tímto činem Adir znovu ožil, ovšem jeho původní duši nahradil právě Stín. 

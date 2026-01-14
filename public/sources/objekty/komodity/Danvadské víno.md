@@ -1,0 +1,2 @@
+- výjimečná a velmi ceněná odrůda vinné révy, která proslavila a obohatila [Danvad](Danvad.md) před jeho zánikem
+- červené hrozny, velké listy

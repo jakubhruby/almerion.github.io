@@ -1,0 +1,3 @@
+ DS-DK 2396
+ 
+ Zprvu banalita – elfové prodali vinice Solmu, ale Danvad sám sebe vidí jako svobodné město včetně vinic, proto se zdráhá posílat jakékoli daně do Solmu. Solm proto pošle armádu vynutit berní právo, vinaři v odpověď nechají zavraždit solmského starostu. Do Kalonu přichází zpráva o tomto atentátu a kníže požaduje po elfech, kterým podle jejich vlastních slov Danvad patří, náhradu. Ti ale nic zaplatit nechtějí, proto začnou situaci řešit pogromem na vinaře a dožadování se zaplacení solmské ztráty. Zároveň se zaplacení dožaduje Solm, dojde tím pádem u města ke střetu třech stran. Nakonec vítězí elfové, ale Danvad je v podstatě zcela zničen.

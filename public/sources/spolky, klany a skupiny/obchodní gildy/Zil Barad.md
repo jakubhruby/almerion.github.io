@@ -1,0 +1,2 @@
+- obchodní gilda v [Bernoldu](Bernold.md)
+- nejvlivnější ve městě, ale začíná ztrácet

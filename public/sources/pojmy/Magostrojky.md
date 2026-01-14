@@ -1,0 +1,2 @@
+- alchymistické předměty založené na hodinářské technice, ovšem poháněné magií
+- v určité míře jsou vyráběné pouze na Fithialu, na Almérionu a jiných kontinentech nejsou v obecném povědomí

@@ -1,0 +1,5 @@
+- mocný čaroděj a mág
+- má napojení na Matyáše a skrze něj i na Willialise
+- dokáže v Matyášově hlavě vyvolávat představy celé říše
+- v porovnání s jinými prastarými jde ale o méně mocnou bytost
+- patří k mladé generaci prastarých, kteří byli zrozeni až po uvěznění ve SBD a jako takový neví nic o důvodech svého zajetí (tuto vědomost prastaří pozbyli, vědí to vlastně už jen Furamarova Pouta - obři vklínění do Trhlin)

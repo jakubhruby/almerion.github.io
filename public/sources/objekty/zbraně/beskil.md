@@ -1,0 +1,2 @@
+- druh dýky užívané ve zlodějské a mordýřské branži
+- původem ze sarkaulských kováren

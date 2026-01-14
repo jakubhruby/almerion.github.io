@@ -1,0 +1,5 @@
+- působení: Palhas
+- vede jej **Nithi**, starší bývalá korzárka
+- sídlí vedle kovárny u **Rocha**
+- také pracují pro město, jsou hlavními konkurenty [Šerosvitu](Šerosvit.md)
+- [[objekty/zbraně/beskil]] mají členové vytetovaný na předloktí

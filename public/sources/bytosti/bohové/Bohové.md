@@ -1,0 +1,5 @@
+- jsou to bývalí zločinci a vyděděnci z domovské planety Thorix
+- ztratili o Almérion zájem a odešli (kam?, kdy?), zůstala tu jen jejich pouta
+- lidé v ně již příliš nevěří, což je výsledek práce [Eriona Temného](Khiellën.md), který si tím ovšem podřezal větev i sám pod sebou
+- myšlenka Furamarova Mnohotvářného Devítiboha byla nahlodána už na začátku, kdy se od něj oddělil jeho vlastní syn [Khiellën](Khiellën.md) 
+- jsou to spíš negativní entity - společnost Furamara Mnohotvářného je tedy zkažená a mnohdy využívá lidi pro svoje “pokusy” - viz Kamenné strážce na Ika-Tari

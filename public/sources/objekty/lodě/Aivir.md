@@ -1,0 +1,2 @@
+- původně [Saëfaredova](bytosti/lidé/dúndarové/Saëfared.md) loď, nyní v držení družiny
+- kapitánem je [Gri](Gri.md)

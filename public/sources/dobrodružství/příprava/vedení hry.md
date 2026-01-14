@@ -1,0 +1,3 @@
+- **mechanika hodin** - jak si prostředí všímá činnosti postav (Stvořitelna 23#50:00)
+- **spotlight** rovnoměrně mezi hráči
+- namísto "**nic jsi nenašel**" použít **komplikace, mylné informace** apod., aby se něco dělo

@@ -1,0 +1,1 @@
+Planeta, na níž jsou kontinenty [Almérion](Almérion.md) a [[Fithial]].

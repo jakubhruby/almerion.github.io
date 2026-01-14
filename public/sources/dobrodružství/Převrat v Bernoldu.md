@@ -1,0 +1,133 @@
+---
+tags:
+  - e103
+  - e104
+  - e105
+  - e106
+  - e107
+  - e108
+---
+# Prostředí
+- družina je prostřednictvím Telérinera, resp. Erise a jeho truhlicové brány přenesena do Bernoldu
+- družina zde má najít a zabít Inîtriho
+- dostanou se tam několik dní poté, co došlo k Efeilovu převratu
+- družina zde zůstává uzamčena, protože nemají cestu zpátky ([Telériner](Telériner.md) je tam schválně nechá)
+- [Inîtri](Inîtri.md) zde již ale také není - zmizel branou do Tarkatui
+- družina má hledat stopy po Inîtrim a možná Efeilovi
+- město je kromě občanské války také sužováno upíry
+
+## Postavy
+- [Maha](Maha.md)
+	- je ukrytá v troskách Karmínového bazaru a snaží se spojit s případnými dalšími přeživšími
+- [Alahím](Alahím.md)
+	- poté, co propustil branou Inîtriho, stal se terčem útoku prvoupírů, kteří ho spolu s mnohými dalšími zatáhli do domu [Yzyl Gadeš](Yzyl%20Gadeš.md) a používají je jako krevní banky
+- [Sahil](Sahil.md)
+	- velitel úklidové čety stráží
+- [Inno](Inno.md)
+	- asasínka Zunulu
+	- najata na pronásledování a zabití členů družiny
+- [Ezbek](Ezbek.md)
+	- Willialisův známý, je to mesín se zaměřením na magostroje
+- [Bael](Bael.md) 
+	- otcův přítel, velitel maradénů
+	- mrtev
+- [Sigíš](Sigíš.md)
+	- současný velitel maradénů
+- [Ašarí](Ašarí.md) 
+	- fádija čarodějka, učí na univerzitě
+- [Efíja](Efíja.md) 
+	- mesína, theurg, přítelkyně Baradů
+- [Zaran](bytosti/lidé/sarkaulové/Zaran.md), [Khalil](Khalil.md), [Sindája](Sindája.md)
+	- roztroušení příznivci Baradů
+- 
+# Scény
+## Intro
+- [x] Karmínový bazar
+	- městské stráže nakládají mrtvá těla na vozíky
+	- jedno se pohne, vztyčí se a zaútočí na stráže
+	- ostatní jej utlučou a na prosby ukončí kolegův život střelou do hlavy
+	- mezitím se z vozíku sesune jiné, chvilku naslouchá neslyšitelnému zvuku a pak vydá se pryč směrem do domu Yzyl Gadeš
+- [x] na střechách u domu Yzyl Gadeš
+	- družina je na střechách u vedlejšího domu 
+	- na domě burúků je [Inno](Inno.md) a chystá se střílet
+	- v jednom okamžiku střelí Matyáše a ten se zřítí do ulice
+	- Boran se vrhne za ním
+	- jsou oba zajati
+- [x] místní si povídají o návratu Solimra Ibn Walli Barada
+	- v části Za potokem
+	- rozhovor poslouchá malá holka, kouše pomeranč
+	- malá holka se rozběhne do města a v Horské bráně něco šeptá strážnému
+	- strážný jde do strážnice a něco poví veliteli
+	- velitel sebere štos lejster a s nimi se vydává do centra, do chrámu Niomhe
+- [x] ještě jednou představení falešného Solimra
+	- tím, čím se minule končilo
+- [x] zánik vnějšího města
+	- jednotlivci jsou loveni
+	- sledujeme jednoho z prvoupírů, jak se "prožírá" ulicí
+	- pak ale narazí na osobu, nějakého asasína, který ho zastaví, neboť mu překážel v cestě
+## Hra
+- [x] Vyvražděné město vstává z mrtvých (úvodní scéna)
+	- po masakru prvoupírů je zhruba polovina obyvatel mrtvá
+	- někteří se probouzejí
+- [x] Cesta k bráně
+	- [Telériner](Telériner.md) nechce, aby družina přišla na to, že má v moci (resp. [Eris](Eris.md) má) truhlicovou bránu - proto se ji bude snažit zamaskovat jako normální bránu uvnitř města (ve staré kapli)
+	- družina bude moct přijít pouze se zavázanýma očima, aby neviděli Erise coby vládce brány a aby neviděli truhlu
+- [x] Vstup do Bernoldu
+	- s Telérinerem se domluví, že jim dá nějaký čas na vyřešení úkolu a pak v určený okamžik bránu znovu otevře
+	- ~~ihned po uzavření brány jsou vrženi do občanské války~~
+- [ ] pátrání po Inîtrim
+	- musí odfiltrovat historky o jeho smrti
+	- zjistí jeho doptávání se na [Alahíma](Alahím.md)
+- [x] Karmínový bazar
+	- družina zde mezi troskami stánků může spatřit některé sarkaulské technické vynálezy, tzv. magostroje
+		- Havadirův šíp
+			- v podstatě samostříl, ale ve formě pušky
+			- je třeba jej pohánět magií
+			- jen na pět výstřelů (jeden vazač), pak je třeba přebít
+			- extrémně drahý - třeba 3000 zlatých
+		- vazač
+			- udrží v sobě 5 zdrojů
+			- akumulátor
+		- vodní kompas
+			- ukazuje směr a přibližnou vzdálenost k nejbližšímu zdroji vody
+			- čím silnější zdroj, tím jistější je ukazatel
+			- stejně jako vše je to na 5 použití - jeden vazač
+	- připomene jim to Telérinerovy vynálezy -> odtud jeho spojení s Bernoldem a Efeilem
+	- mnohá těla zde ožívají - strážní je nestačí spálit
+- [ ] pronásledování gildou [Zunul](Zunul.md)
+	- Zunul má samozřejmě echo od Erise, že ve městě je družina
+	- asasínka [Inno](bytosti/lidé/sarkaulové/Inno.md) po nich jde
+- [x] Dům [Zil Barad](Zil%20Barad.md)
+	- Willialisovi se mohou vrátit vzpomínky na vraždu rodičů - dům vypadá stejně jako kdysi - všude krev, mrtvá těla
+	- dům od svržení Zil Baradů (konec 2400) sloužil už pouze jako základna pro odboj věrných
+- [x] Dům [Yzyl Gadeš](Yzyl%20Gadeš.md)
+	- nově hnízdo upírů
+	- vyprošťování Alahíma - ten jim pravděpodobně při záchraně umře, ale poví jim aspoň o další bráně
+	- v momentě, kdy budou chtít zachránit Alahíma, může jej zabít Inno
+	- Willialisovi přeskočí a začne vše kolem sebe pálit
+- [x] hlásí se staří přátelé
+	- přes Ezbeka, který jakoby ožil Willialisovým návratem, se hlásí někteří pozůstalí věrní
+- [x] falešný Solimr
+	- Ašarí ukáže "svého" Solimra davům, aby ještě více ujistila Efeila, že je to opravdu on
+	- družina toho může být svědkem
+- [x] infiltrace centra a záchrana Matyáše
+	- Matyáš je ovládaný Ašarí, která se jej snaží použít jako návnadu na Efeila
+	- je ukrytý v chrámu Niomhe, kde sídlí i Ašarí
+	- bude třeba odhalit Ašarí jako dvojitého agenta
+- [x] horký kotel uvnitř centra
+	- proti sobě stojí chrám Niomhe (sídlo Efeila) a vypálený dům Zil Barad
+	- do toho je zde spousta lidí, kteří utekli z vnějšího města
+- [x] útok na Efeila
+	- Ašarí bude chtít naplnit svůj plán s Matyášem jako živou bombou, klidně družině nakuká, že Matyáš jen něco ponese - skutečně může dostat nějakou atrapu, ale Ašarí nechce riskovat, že mu to zabaví
+- [ ] ~~Willialisovo dilema~~
+	- záchrana Matyáše × zabití Efeila
+- [ ] ~~Zaranova zrada~~
+	- v určitém okamžiku Zaran zradí - podplatí ho Efeilova strana, aby vyzradil plán nebo odhalil úkryt
+- [ ] [Abd Zunul](Abd%20Zunul.md) je mrtev
+	- vypadá to jako sebevražda
+	- je nalezen s podřezanými žilami ve své lázni
+	- jeho synové se dožadují pátrání po vrahovi (navrhují prověřit družinu) a chtějí zachovat Zunul v čele města
+	- ve skutečnosti Abd Zunula popravila jeho dcera [Iríja](Iríja.md)
+- [x] čištění města od prvoupírů
+	- lidé se bojí vrátit do svých domovů
+	- sídlo [Yzyl Gadeš](Yzyl%20Gadeš.md) je vypálené, ale stále obývané netvory

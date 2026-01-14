@@ -1,0 +1,1 @@
+Hvězda planetárního systému.

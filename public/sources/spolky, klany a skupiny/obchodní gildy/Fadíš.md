@@ -1,0 +1,2 @@
+- obchodní gilda v [Bernoldu](Bernold.md)
+- mladý Eno Fadíš je manželem [Mahiny](Maha.md) sestry 

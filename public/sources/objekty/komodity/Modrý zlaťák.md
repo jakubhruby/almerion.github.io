@@ -1,0 +1,2 @@
+- odrůda vinné révy
+- vyšlechtil ji elf [[Tun]], ale zásluhy si přisvojil majitel vinice [[Zindar]]

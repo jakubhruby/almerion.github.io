@@ -1,0 +1,4 @@
+- obchodní gilda v [Bernoldu](Bernold.md)
+- jejími poradci jsou [Efeil](Efeil.md) a [Eris](Eris.md)
+- [Abd Zunul](Abd%20Zunul.md) - hlava rodu
+- Efeil byl původně rádcem [Yzyl Gadeš](Yzyl%20Gadeš.md), ale jen na oko

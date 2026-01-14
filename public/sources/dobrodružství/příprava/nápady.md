@@ -1,0 +1,26 @@
+- [Majitel panství, kterého se poddaní báli ještě 100 let po jeho smrti | Stream](https://www.televizeseznam.cz/video/tajemno/majitel-panstvi-ktereho-se-poddani-bali-jeste-100-let-po-jeho-smrti-63902323)
+- [❖ ÚŽASNÉ BYTOSTI SLOVANSKÉ MYTOLOGIE | Lore of Earth: Slovanská Mytologie by LUKAS IV](https://www.youtube.com/watch?v=BJQofU3QmvE&ab_channel=LukasIV.%26LibraryofLoreLukasIV.%26LibraryofLore)
+- [Fexti: Čeští bojovníci, kteří dokáží zabíjet i po smrti | Stream](https://www.stream.cz/tajemno/fexti-cesti-bojovnici-kteri-dokazi-zabijet-i-po-smrti-64048871)
+- [Po stopách horských strážců: Krakonoš a Swiza mají zřejmě reálnou předlohu – EnigmaPlus.cz](https://enigmaplus.cz/po-stopach-horskych-strazcu-krakonos-a-swiza-maji-zrejme-realnou-predlohu)
+- výměna postav
+- tiché místo
+- PTSD / John Rambo
+- náznaky starého kontinentu před Furamarovým příchodem
+- chlapík buduje smírčí kříž na znamení svého zločinu, pro jeho zbudování ale spáchá další zločin
+- Tři princové před svými nohsledy leccos skrývají aby nedošlo k prozrazení celého plánu, pokud někdo zradí nebo je zajat
+- Cizí družina je rozprášena přičiněním vesničanů a ti se to snaží zakrýt
+- Duševně zaostalá žena je považována za polednici
+- soboj bez zbraní proti ozbrojeným
+- survival ve velké bitvě
+- kontroverzní/zvrácené CP - druid v lese, který nesnáší stromy a poráží je
+- Fithial 
+	- možnost získat tajenou informaci o podstatě [SBD](Svět%20bloudivých%20duší.md) a prastarých
+	- bernoldští učenci totiž bádali v místě Trhliny uzavřené ve [Válce stínů](Válka%20stínů.md) a něco o [SBD](Svět%20bloudivých%20duší.md) zjistili
+- potracené dítě se mstí (vaesen)
+- úkol zabít někoho, kod je držen v zajetí, pro jeho vlastní dobro, resp. zbavení se rukojmí
+- dvojčata, o kterých se neví, že jsou dvojčata
+- myšlenkový virus - něco jako písnička, které se nejde zbavit, ale je to něco, co postavu nutí něco dělat
+- náboženský fanatik - vyhlašuje své kázání podobně jako ti v Plzni na náměstí
+- některé město by mohlo mít starý přístav u dřívějšího koryta řeky z doby před Rozpadem
+- zvukový rébus - Stvořitelna 46@35:00
+- v dole je těženo stříbro (ve skutečnosti kobalt), který zabíjí horníky

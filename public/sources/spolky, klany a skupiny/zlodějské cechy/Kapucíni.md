@@ -1,0 +1,5 @@
+- působení: Palhas
+- sídlí přímo v hospodě Na Rohu v Nudlové čtvrti
+- vede jej Nuraj, ale tajně, ve skryté identitě známé právě jako Kapucín
+- nosí kapuci přes hlavu tak, aby je nebylo poznat
+- v jejich řadách je i mnoho vlivných měšťanů

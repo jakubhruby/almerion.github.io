@@ -1,0 +1,1 @@
+- černosklo je jedna z důležitých surovin pro výrobu [upíra](Upír.md)

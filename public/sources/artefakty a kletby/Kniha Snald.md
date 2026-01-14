@@ -1,0 +1,3 @@
+- podle pověstí soupis všech známých kouzel
+- jejími autory jsou údajně žáci samotného Rraolda Stvořitele
+- Rraold prý nikdy na myšlenku sepsání kouzel nepřistoupil, jeho žáci se do práce pustili až po jeho smrti a proti jeho vůli

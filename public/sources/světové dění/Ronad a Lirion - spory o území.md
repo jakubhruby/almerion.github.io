@@ -1,0 +1,2 @@
+# 33. DS 2400 - ?
+Ronad s Lirionem dlouhodobě soupeří o úrodné území mezi hvozdy a řekou Onorskou řekou. Napětí vyeskalovalo vykradením lirionské pokladnice ronadským špehem, čím Ronad vyprovokoval Lirion k útoku. Ronadští se ovšem opevnili ve Štítném hřbetu a zastavili lirionské v jejich postupu.

@@ -1,0 +1,4 @@
+---
+tags:
+  - svobodné_město
+---

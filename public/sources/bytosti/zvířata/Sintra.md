@@ -1,0 +1,1 @@
+Sněžná kočkovitá šelma vyskytující se v oblasti Eldui Mindol.

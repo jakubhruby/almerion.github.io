@@ -1,0 +1,8 @@
+- pouta Furamara Mnohotvářného
+- dávno před tím, než sem přivedl Rraolda, udeřil do světa svou holí a do Trhlin, které se objevily, uvrhl všechny původní obyvatele. Protože ale Trhliny nedokázal znovu zavřít, alespoň tedy celý kontinent zalil vodou, čímž chtěl vězně utopit jako koťata
+- poté, co spolu s Raroldem kontinent znovu vyzdvihl, zjistil, že v Trhlinách mnozí tvorové přežili. Vydal se tedy do Trhlin, vybral si z původních obyvatel devět mohutných skalních obrů, přivedl je k ústí Trhlin a tam je svými čáry usmrtil a jejich těla navždy vklínil do vstupů do Trhlin 
+- seznam devíti obrů:
+	- [Tar-Nammu](Tar-Nammu.md) - [Diamantový důl](Diamantová%20soutěska.md)
+	- Mirakzigul - Khazbodské vrchy
+	- Amanibaz - Mirenth
+	- Uzulbaran - 

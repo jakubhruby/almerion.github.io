@@ -1,0 +1,1 @@
+Přízračná bytost různorodého tvaru i velikosti, pocházející pravděpodobně ze [SBD](Svět%20bloudivých%20duší.md). Skutečnost je taková, že jde o magické projekce prastarých, kteří navštěvují Svět živých. Stejným způsobem se lidé jeví jim, když navštěvují [SBD](Svět%20bloudivých%20duší.md).

@@ -1,0 +1,2 @@
+- viz heslo [Sarkalové](Sarkaulové.md)
+- kontinent je ještě více prosycen magií než Almérion, ale magie je použitá jako pohon pro vynálezy techničtějšího charakteru

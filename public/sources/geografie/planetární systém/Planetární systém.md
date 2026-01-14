@@ -1,0 +1,3 @@
+- hvězda [[Muninsëll]]
+- planeta [[Ésmaëll]]
+- měsíce [[Ëan]] a [[Fanol]]

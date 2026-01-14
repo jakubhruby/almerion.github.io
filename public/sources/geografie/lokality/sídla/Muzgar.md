@@ -1,0 +1,11 @@
+---
+aliases:
+  - Muzgarim
+  - Pohyblivé město
+---
+- pohyblivé (kočovné) pouštní město na sever od [Bernoldu](Bernold.md) a [Izarimišed](geografie/lokality/pohoří%20a%20krajinné%20útvary/Karmínové%20hory.md) a jižně od [Šared Izarim](Mizející%20hory.md)
+- město sestává vlastně pouze ze stanů rozličných velikostí a je kočovné - vždy obsadí některou z oáz a do vyčerpání zásob u ní zůstává
+- obvykle se stěhuje jednou až dvakrát ročně
+- historická domovina města je ovšem starobylý Muzgarim, pískem zavátá oblast na severních svazích [Izarimišed](geografie/lokality/pohoří%20a%20krajinné%20útvary/Karmínové%20hory.md), kam vede skalnatá cesta z Bernoldu
+	- v tom místě se nachází stejnojmenná oáza a je to jedna z častých zastávek Muzgaru
+	- v Muzgarim nomádi dlouho nezůstávají, protože je tu již velmi málo vody a zdrojů

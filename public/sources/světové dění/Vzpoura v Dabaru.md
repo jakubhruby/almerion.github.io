@@ -1,0 +1,2 @@
+### 33. DP 2399
+Na vladařském stolci sedí již delší dobu vladař, který je podle některých barbarů neprávoplatný. Velitel Okkr měl za to, že pokud najde Dennehovo kopí, bude ho moci dát svému vlastnímu favoritovi, který se snažil vládu převzít. Současný vládce je ambiciózní a zřejmě by se i dal přesvědčit ke spolupráci se Třemi princi.

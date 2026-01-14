@@ -1,0 +1,13 @@
+- mystický kámen funguje jako portál do jakési "dvorany", odkud lze projít k nějakému jinému kameni
+- každý lze aktivovat jen jednou mezi soumrakem a úsvitem
+- kameny jsou usazeny v místech, kde bohové naposledy odešli ze světa
+- umístění:
+	- [Furamar](Furamar.md) - trůn na vrcholu Numbiramu
+	- [Dehéa](Dehéa.md) - Daliemon
+	- [Iawrin](Iawrin.md) - Daliemon
+	- [Niomhe](Niomhe.md) - hvozdy v Elfii
+	- [Khiellën](Khiellën.md) - poblíž Solmu
+	- [Denneh](Denneh.md) - Rúvak Mender
+	- [Sepha](Sepha.md) - Erodor
+	- [Ahaur](Ahaur.md) - Dirling
+	- [T'tiwu](T'tiwu.md) - na dohled od Marvadu

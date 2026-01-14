@@ -1,0 +1,32 @@
+![Tar-Nammu|300](Tar-Nammu.png)
+- jeden z devíti obrů, které [Furamar](Furamar.md) zneužil jako **klíny** do [Trhlin](Trhliny.md)
+-  do tváře má vtesaná jména těch prastarých, které za svého života zabil, aby získal jejich sílu:
+	- Enšadar
+	- Ninmara
+	- Ur-Zamesh
+	- Šuligara
+	- Amašutu
+	- Lugalnadi
+	- Ilibara
+	- Temušar
+	- Ninzadu
+	- Kar-Enluma
+	- Šegida
+	- Urabzu
+	- Dumu-Enna
+	- Ninlurra
+	- Šešanna
+	- Enlamesh
+	- Gimzara
+	- Amagiddu
+	- Lugalzi-neš
+	- Zamurani
+	- Ešdama
+	- Ninzalim
+	- Ur-Maduga
+	- Ilišar
+	- Guda-Enzu
+	- Šumurrat
+	- Lamgidu
+	- Enzabira
+	- Tukur-Sinua

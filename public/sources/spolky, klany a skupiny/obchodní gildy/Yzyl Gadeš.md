@@ -1,0 +1,4 @@
+- obchodní gilda
+- [Bernold](Bernold.md)
+- na vzestupu až do [23. DS 2401](Světové%20dění.md#2401), kdy byl vyvražděn gildou [Zunul](Zunul.md)
+- - půdvoně byl jejím rádcme Efeil, ale jen na oko, zradil je

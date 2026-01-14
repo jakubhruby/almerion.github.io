@@ -1,0 +1,15 @@
+- devět lidí:
+	- K - [Ferkas z Farantolu](Ferkas%20z%20Farantolu.md)
+	- h - [Chrt](Chrt.md)
+	- i - [Vaillos](Vaillos.md)
+	- e - [Karakh](Karakh.md)
+	- l - [Mifri](bytosti/neživí/nemrtví/Mifri.md)
+	- l - [Velfri](Velfri.md)
+	- ë - [Garudas](Garudas.md)
+	- n - [Meller](Meller.md)
+	- znak - [Runec z Ryzčí](Runec%20z%20Ryzčí.md)
+- jsou poznamenáni znaky erionského pektu a Erionova znaku
+- elfská dvojčata [Mifri](bytosti/neživí/nemrtví/Mifri.md) a [Velfri](Velfri.md) o sobě dlouho nevěděla, až je dal dohromady [Ferkas z Farantolu](Ferkas%20z%20Farantolu.md) a spol.
+- tito jsou všichni reinkarnací dřívějších hrdinů, kteří položili svůj život v boji proti Erionovým stínům a kterým dal [Furamar](Furamar.md) možnost prožít nový život vtělením do nových těl
+- co ale [Furamar](Furamar.md) nevěděl, že na tento jeho skutek uvalil Erion dnes i jím již zapomenutou kletbu – každý, koho [Furamar](Furamar.md) přivolá zpět ze Světa bloudivých duší, bude označen Erionovým jménem a po své druhé smrti nepřijde k Furamarovi, ale stane se Erionovým [vazalem](Erionovi%20vazalové), v podstatě otrokem, ale obdařeným mnohem větší mocí než kterýkoli jiný nemrtvý
+- Erion jako nedobrovolný pán mrtvých nehodlal totiž trpět jakékoli Furamarovy zásahy do koloběhu života a smrti, protože takovéhle činy považoval za arogantní postoj velkého boha vůči jemu samému a jeho povinnosti k [SBD](Svět%20bloudivých%20duší.md)
